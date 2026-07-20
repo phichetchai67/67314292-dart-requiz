@@ -18,7 +18,7 @@ class Drink extends MenuItem{
   :super(name,basePrice);
 
   @override
-  
+  double total1() => basePrice + (10 * toppings);
 }
 class Food extends MenuItem{
 
