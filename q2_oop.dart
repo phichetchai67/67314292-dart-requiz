@@ -27,6 +27,16 @@ class Food extends MenuItem{
   Food(String name,double basePrice,this.size)
   :super(name,basePrice);
 
+  var multesize ={
+    'S':1.0,
+    'M':1.2,
+    'L':1.5,
+  };
+
   @override
+  double total2() => basePrice * multesize[size]!;
+}
+void main(){
+  List
 }
 
